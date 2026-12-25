@@ -10,4 +10,3 @@ High school junior heading toward applied math and quantitative finance. I like 
 
 **Tools:** TypeScript, React, Python, statistics (empirical Bayes, backtesting), pose tracking.
 
-I build with AI coding tools (Claude Code). I set the goals, make the product and method decisions, and check the results.
